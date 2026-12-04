@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8fa;
+    color: #333;
+}
+
+header {
+    background: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo {
+    color: #c56c89;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c56c89;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 8%;
+    gap: 35px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #c56c89;
+}
+
+.hero p {
+    color: #666;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.hero img {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 25px;
+    border: 6px solid white;
+    box-shadow: 0 10px 30px #c56c8940;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #c56c89;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+h2 {
+    color: #c56c89;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #ddd5;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.skills span {
+    background: #f8e3eb;
+    padding: 12px 18px;
+    border-radius: 20px;
+}
+
+footer {
+    background: #c56c89;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero img {
+        width: 230px;
+        height: 290px;
+    }
+}
+#contact .card {
+    color: #333;
+    text-align: center;
+}
+
+#contact .card h3 {
+    color: #c56c89;
+    margin-bottom: 10px;
+}
